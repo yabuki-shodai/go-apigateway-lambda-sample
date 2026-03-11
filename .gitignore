@@ -1,0 +1,19 @@
+.DS_Store
+
+# Go
+*.test
+*.out
+/api/*/bootstrap
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Build artifacts
+/terraform/artifacts/
